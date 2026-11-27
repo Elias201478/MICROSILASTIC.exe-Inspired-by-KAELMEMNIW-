@@ -1,4 +1,6 @@
 # MICROSILASTIC.exe-Inspired-by-KAELMEMNIW-
+code i written in 10 hours
+
 this malware is safe btw it can countain a lot of payloads.
 I'm also not responsible for any damages run it at your own risk.
 # AGPL License
